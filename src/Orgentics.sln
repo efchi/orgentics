@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.2.11415.280 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Orgentics", "Orgentics.csproj", "{6B7E3827-4109-0DBC-C306-D119E0FCBADD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6B7E3827-4109-0DBC-C306-D119E0FCBADD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B7E3827-4109-0DBC-C306-D119E0FCBADD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B7E3827-4109-0DBC-C306-D119E0FCBADD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B7E3827-4109-0DBC-C306-D119E0FCBADD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {37196BAD-B605-445A-86A7-037725CADDC2}
+	EndGlobalSection
+EndGlobal

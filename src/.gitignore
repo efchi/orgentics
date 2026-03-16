@@ -1,0 +1,5 @@
+# Custom
+_data/secrets
+_data/secrets/*
+_docs/pvt
+_docs/pvt/*
